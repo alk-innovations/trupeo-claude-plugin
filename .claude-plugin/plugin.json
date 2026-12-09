@@ -1,8 +1,8 @@
 {
   "name": "trupeo",
   "displayName": "Trupeo",
-  "version": "1.2.1",
-  "description": "Answer and organize the shared email of your association, school, small business, works council (CSE), strata committee or HOA board from Claude: triage, replies in the team's name, writing to a contact group at once, membership fees, board handovers, parents', customers', employees' and owners' requests, through the Trupeo connector and your own Trupeo rights.",
+  "version": "1.2.2",
+  "description": "Answer and organize the shared email of your association, school, small business, works council (CSE), strata committee or HOA board from Claude: triage, replies in the team's name, writing to a contact group at once, membership fees, board handovers, parents', customers', employees' and owners' requests, through the Trupeo connector and your own Trupeo rights. In a school, children's data from parents' emails is used only by staff to handle the school's own email: see Children's data in the README.",
   "author": {
     "name": "ALK Innovations",
     "url": "https://www.trupeo.com"

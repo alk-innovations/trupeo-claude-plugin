@@ -41,6 +41,16 @@ The plugin contains only instructions (Markdown) and the address of the Trupeo c
 - Help: https://www.trupeo.com/help/connect-an-assistant/
 - Support: https://www.trupeo.com/help/
 
+## Children's data (schools)
+
+A school's shared mailbox holds what parents write about their children: absences, pick-up changes, registrations, sometimes health or family matters. This is how that data is used when a school uses this plugin:
+
+- **Who uses it.** Only the school's own staff (office, head, teachers) who are members of the mailbox in Trupeo. Claude works with that staff member's account and sees only the conversations that person can already see in Trupeo, within their rights and scopes. The plugin is not meant for children or parents to use.
+- **What it is used for.** Only to handle the school's own email, at the staff member's request: confirming an absence, routing a message to the office, the head or the teacher, drafting a reply, sending a notice to a class's parents. It is not used for profiling, advertising or grading, and Trupeo does not use it to train AI models.
+- **What Claude is told not to do.** Record anything about a child beyond what the parent wrote; put a child's health, behavior, difficulties or family situation into team notes; discuss those matters by email (it offers an appointment instead); show families each other's addresses (notices to a class go to its contact group in Bcc); send anything without the staff member's yes.
+- **Where it goes.** The plugin stores nothing and runs no code. Trupeo sends Claude only what the staff member's request needs, when it is asked. What Claude receives is processed by Anthropic under the terms and data settings of the staff member's Claude account.
+- **Who is responsible.** The school is the controller of its pupils' and parents' data. ALK Innovations processes it on the school's behalf under Article 28 of the GDPR and its [Data Processing Agreement](https://www.trupeo.com/dpa/); the school keeps the legal basis it needs, including parental consent for children under 15 where it applies ([privacy policy](https://www.trupeo.com/privacy/), sections 11 and 12). Parents exercise their rights with the school, which can remove Claude's access at any time from Settings, Your account, Assistants in Trupeo.
+
 ## Contributing
 
 Corrections and ideas are welcome: see [CONTRIBUTING.md](CONTRIBUTING.md). Report security issues privately, as [SECURITY.md](SECURITY.md) explains.
