@@ -37,7 +37,7 @@ A Trupeo account (free trial, no credit card) with at least one shared mailbox c
 
 The plugin contains only instructions (Markdown) and the address of the Trupeo connector. It runs no code on your computer and stores nothing. When Claude uses the connector, Trupeo sends it only what it asks for on your behalf, within your own rights: the conversations, contacts, contact groups, members, labels and preferences of the mailboxes you belong to. Signing in uses OAuth on Trupeo's own page, and you can remove Claude's access at any time from the Assistants page of your account in Trupeo.
 
-The privacy policy, help and support pages are linked from the plugin's listing and from the Trupeo website.
+The privacy policy, help and support pages are linked from the plugin's listing; the privacy policy, the Data Processing Agreement and the security page are also in the footer of every page of the Trupeo website.
 
 ## Children's data (schools)
 
@@ -47,7 +47,7 @@ A school's shared mailbox holds what parents write about their children: absence
 - **What it is used for.** Only to handle the school's own email, at the staff member's request: confirming an absence, routing a message to the office, the head or the teacher, drafting a reply, sending a notice to a class's parents. It is not used for profiling, advertising or grading, and Trupeo does not use it to train AI models.
 - **What Claude is told not to do** (in the school, triage and reply skills). Record anything about a child beyond what the parent wrote; put a child's health, behavior, difficulties or family situation into team notes; discuss those matters by email (it offers an appointment instead); show families each other's addresses (notices to a class go to its contact group in Bcc); send anything without the staff member's yes.
 - **Where it goes.** The plugin stores nothing and runs no code. Trupeo sends Claude only what the staff member's request needs, when it is asked. What Claude receives is processed by Anthropic under the terms and data controls of the staff member's Claude account.
-- **Who is responsible.** The school is the controller of its pupils' and parents' data. ALK Innovations processes it on the school's behalf under Article 28 of the GDPR and its Data Processing Agreement; the school keeps the legal basis it needs for its pupils' data (Trupeo privacy policy, sections 11 and 12). Parents exercise their rights with the school. Each staff member can remove Claude's access at any time from the Assistants page of their account in Trupeo, and a mailbox owner who removes a member from the mailbox ends what that member's Claude can see in it.
+- **Who is responsible.** The school is the controller of its pupils' and parents' data. ALK Innovations processes it on the school's behalf under Article 28 of the GDPR and its Data Processing Agreement; the school keeps the legal basis it needs for its pupils' data (Trupeo privacy policy, sections 11 and 12). Both documents are linked from the footer of every page of the Trupeo website, under Privacy and Data processing (DPA). Parents exercise their rights with the school. Each staff member can remove Claude's access at any time from the Assistants page of their account in Trupeo, and a mailbox owner who removes a member from the mailbox ends what that member's Claude can see in it.
 
 ## Contributing
 
